@@ -1,7 +1,7 @@
 {
-  "name": "どんべい譜面難易度表",
-  "symbol": "丼",
-  "tag": "丼",
+  "name": "\u3069\u3093\u3079\u3044\u8b5c\u9762\u96e3\u6613\u5ea6\u8868",
+  "symbol": "\u4e3c",
+  "tag": "\u4e3c",
   "data_url": "https://do811.github.io/donbei_chart_table_page/score.json",
   "level_order": [
     "0",
