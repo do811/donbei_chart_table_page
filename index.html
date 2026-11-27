@@ -1,31 +1,208 @@
 <!doctype html>
 <html lang="ja">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="bmstable" content="header.json">
-<title>BMS難易度表</title>
-<style>
-*{box-sizing:border-box}body{margin:0;color:#212529;background:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:#212529;color:#fff;padding:11px 16px;font-size:20px;margin-bottom:16px;overflow-wrap:anywhere}
-main{max-width:1320px;margin:auto;padding:0 12px 28px}.intro{background:#d1e7dd;color:#0f5132;border:1px solid #badbcc;border-radius:4px;padding:14px 16px;margin-bottom:16px}
-nav{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}nav a{background:white;padding:2px 8px;border:1px solid #a9c7b5;border-radius:3px;text-decoration:none;color:#145c38}
-.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:680px;table-layout:fixed}th,td{padding:5px 7px;border-bottom:1px solid #dce0e3;text-align:left;vertical-align:middle;overflow-wrap:anywhere}
-thead,.group{background:#212529;color:#fff}.group td{text-align:center;font-weight:700;padding:5px;scroll-margin-top:8px}.chart{background:#f8f9fa}.chart.alt{background:#e9ecef}.chart:hover{background:#dfe3e6}a{color:#0d6efd}a:hover{color:#0a58ca}
-.links{text-align:center}.comment{white-space:pre-wrap;font-size:.9rem}.empty{text-align:center;color:#6c757d;padding:18px}th:nth-child(1){width:7%}th:nth-child(2){width:33%}th:nth-child(3){width:27%}th:nth-child(4),th:nth-child(5){width:7%}th:nth-child(6){width:6%}th:nth-child(7){width:13%}
-@media(max-width:1399px){main{max-width:1140px}}@media(max-width:1199px){main{max-width:960px}}@media(max-width:991px){main{max-width:720px}}@media(max-width:767px){main{max-width:100%}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="bmstable" content="https://do811.github.io/donbei_chart_table_page/header.json" />
+  <title>BMS難易度表</title>
+  <style>
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      color: #212529;
+      background: #fff;
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif
+    }
+
+    header {
+      background: #212529;
+      color: #fff;
+      padding: 11px 16px;
+      font-size: 20px;
+      margin-bottom: 16px;
+      overflow-wrap: anywhere
+    }
+
+    main {
+      max-width: 1320px;
+      margin: auto;
+      padding: 0 12px 28px
+    }
+
+    .intro {
+      background: #d1e7dd;
+      color: #0f5132;
+      border: 1px solid #badbcc;
+      border-radius: 4px;
+      padding: 14px 16px;
+      margin-bottom: 16px
+    }
+
+    nav {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin: 10px 0
+    }
+
+    nav a {
+      background: white;
+      padding: 2px 8px;
+      border: 1px solid #a9c7b5;
+      border-radius: 3px;
+      text-decoration: none;
+      color: #145c38
+    }
+
+    .wrap {
+      overflow-x: auto
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      table-layout: fixed
+    }
+
+    th,
+    td {
+      padding: 5px 7px;
+      border-bottom: 1px solid #dce0e3;
+      text-align: left;
+      vertical-align: middle;
+      overflow-wrap: anywhere
+    }
+
+    thead,
+    .group {
+      background: #212529;
+      color: #fff
+    }
+
+    .group td {
+      text-align: center;
+      font-weight: 700;
+      padding: 5px;
+      scroll-margin-top: 8px
+    }
+
+    .chart {
+      background: #f8f9fa
+    }
+
+    .chart.alt {
+      background: #e9ecef
+    }
+
+    .chart:hover {
+      background: #dfe3e6
+    }
+
+    a {
+      color: #0d6efd
+    }
+
+    a:hover {
+      color: #0a58ca
+    }
+
+    .links {
+      text-align: center
+    }
+
+    .comment {
+      white-space: pre-wrap;
+      font-size: .9rem
+    }
+
+    .empty {
+      text-align: center;
+      color: #6c757d;
+      padding: 18px
+    }
+
+    th:nth-child(1) {
+      width: 7%
+    }
+
+    th:nth-child(2) {
+      width: 33%
+    }
+
+    th:nth-child(3) {
+      width: 27%
+    }
+
+    th:nth-child(4),
+    th:nth-child(5) {
+      width: 7%
+    }
+
+    th:nth-child(6) {
+      width: 6%
+    }
+
+    th:nth-child(7) {
+      width: 13%
+    }
+
+    @media(max-width:1399px) {
+      main {
+        max-width: 1140px
+      }
+    }
+
+    @media(max-width:1199px) {
+      main {
+        max-width: 960px
+      }
+    }
+
+    @media(max-width:991px) {
+      main {
+        max-width: 720px
+      }
+    }
+
+    @media(max-width:767px) {
+      main {
+        max-width: 100%
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header id="name">BMS難易度表</header>
-<main>
-<section class="intro"><div id="summary"></div><nav id="levels" aria-label="難易度別リンク"></nav></section>
-<div class="wrap"><table>
-<thead><tr><th>Level</th><th>Title</th><th>Artist</th><th>本体</th><th>差分</th><th>view</th><th>コメント</th></tr></thead>
-<tbody id="rows"></tbody></table></div>
-<noscript>難易度表の表示にはJavaScriptを有効にしてください。</noscript>
-</main>
-<script type="application/json" id="header-data">
+  <header id="name">BMS難易度表</header>
+  <main>
+    <section class="intro">
+      <div id="summary"></div>
+      <nav id="levels" aria-label="難易度別リンク"></nav>
+    </section>
+    <div class="wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Title</th>
+            <th>Artist</th>
+            <th>本体</th>
+            <th>差分</th>
+            <th>view</th>
+            <th>コメント</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <noscript>難易度表の表示にはJavaScriptを有効にしてください。</noscript>
+  </main>
+  <script type="application/json" id="header-data">
 {
   "name": "どんべい譜面難易度表",
   "symbol": "丼",
@@ -34,7 +211,7 @@ thead,.group{background:#212529;color:#fff}.group td{text-align:center;font-weig
   "course": []
 }
 </script>
-<script type="application/json" id="score-data">
+  <script type="application/json" id="score-data">
 [
   {"level": "0", "title": "Jelly Sangria[Another]", "artist": "chiiyuri", "url": "https://drive.google.com/file/d/1iF0jhulY0BZgFtsZCEommY0R1buLyIbL/view?usp=sharing", "url_diff": "", "comment": "BOF22同梱\u000d\u000a26/10/19", "sha256": "40eca331a0cbf36131e0d061636f0014c24a640afc909ad661ede1bb0fd1770f", "md5": "831547bb8ac2b88c5fbe0ad67c3d1be5"},
   {"level": "0", "title": "ODEN WARDEN[Another]", "artist": "chiiyuri : obj どんべい", "url": "https://drive.google.com/file/d/1zFMZKKzCBLYc_idxmgpQDT7cmaNb-Fa0/view?usp=drive_link", "url_diff": "", "comment": "Bた'26同梱\u000d\u000a26/1/15", "sha256": "27eb6e848892350e5e6666ce9988a262594da3cf987610b3c1a4c51383dbe345", "md5": "cc4f61b42d7063213413a8ed9d75dffd"},
@@ -54,53 +231,54 @@ thead,.group{background:#212529;color:#fff}.group td{text-align:center;font-weig
   {"level": "17", "title": "幻の花園 -不見のザナドゥ-(BMS Edit)[豚骨]", "artist": "Neun_jack BGI:morph", "url": "http://beatmaniauet.sakura.ne.jp/BMS/uet_morph_Flowerland_ogg.zip", "url_diff": "https://stellabms.xyz/upload/7921", "comment": "ソフラン，乱打\u000d\u000a26/7/4", "sha256": "85c82bc968115a7e2086f9792304bfb8045c73c7247da668358d37f412ec970b", "md5": "de3f21ff8c951c2ce10f7cd294da1cc2"}
 ]
 </script>
-<script>
-'use strict';
-// JSONをHTML文字列として挿入せず、DOM APIで安全に描画する。
-const header = JSON.parse(document.getElementById('header-data').textContent);
-const charts = JSON.parse(document.getElementById('score-data').textContent);
-document.title = header.name;
-document.getElementById('name').textContent = header.name;
-document.getElementById('summary').textContent = `登録譜面数：${charts.length} ／ 難易度：${header.symbol}${header.level_order[0]} ～ ${header.symbol}${header.level_order.at(-1)}`;
-const rows = document.getElementById('rows');
-const nav = document.getElementById('levels');
-function cell(row, text = '', cls = '') {
-  const td = row.insertCell(); td.textContent = text; td.className = cls; return td;
-}
-function link(parent, url, text) {
-  if (!url) return;
-  try {
-    const u = new URL(url);
-    if (!['http:', 'https:'].includes(u.protocol)) return;
-    const a = document.createElement('a'); a.href = u.href; a.textContent = text;
-    a.target = '_blank'; a.rel = 'noopener noreferrer'; parent.append(a);
-  } catch (_) { /* 不正なURLはリンクにしない。 */ }
-}
-const groups = new Map();
-for (const c of charts) {
-  if (!groups.has(String(c.level))) groups.set(String(c.level), []);
-  groups.get(String(c.level)).push(c);
-}
-for (const level of header.level_order) {
-  const group = groups.get(String(level)); if (!group?.length) continue;
-  const mark = header.symbol + level;
-  const anchor = document.createElement('a'); anchor.href = '#level-' + level; anchor.textContent = mark; nav.append(anchor);
-  const sep = rows.insertRow(); sep.className = 'group'; sep.id = 'level-' + level;
-  const groupCell = cell(sep, `${mark} (${group.length}譜面)`); groupCell.colSpan = 7;
-  group.forEach((c, i) => {
-    const row = rows.insertRow(); row.className = 'chart' + (i % 2 ? ' alt' : '');
-    cell(row, mark);
-    const title = cell(row);
-    if (/^[a-f0-9]{32}$/i.test(c.md5)) link(title, 'https://bms-ir.org/new/song?songmd5=' + encodeURIComponent(c.md5), c.title);
-    else title.textContent = c.title;
-    cell(row, c.artist); link(cell(row, '', 'links'), c.url, '本体');
-    link(cell(row, '', 'links'), c.url_diff, '差分');
-    if (/^[a-f0-9]{32}$/i.test(c.md5)) link(cell(row, '', 'links'), 'https://bms-score-viewer.pages.dev/view?md5=' + encodeURIComponent(c.md5), 'view');
-    else cell(row);
-    cell(row, c.comment || '', 'comment');
-  });
-}
-if (!charts.length) { const td = cell(rows.insertRow(), '登録されている譜面はありません。', 'empty'); td.colSpan = 7; }
-</script>
+  <script>
+    'use strict';
+    // JSONをHTML文字列として挿入せず、DOM APIで安全に描画する。
+    const header = JSON.parse(document.getElementById('header-data').textContent);
+    const charts = JSON.parse(document.getElementById('score-data').textContent);
+    document.title = header.name;
+    document.getElementById('name').textContent = header.name;
+    document.getElementById('summary').textContent = `登録譜面数：${charts.length} ／ 難易度：${header.symbol}${header.level_order[0]} ～ ${header.symbol}${header.level_order.at(-1)}`;
+    const rows = document.getElementById('rows');
+    const nav = document.getElementById('levels');
+    function cell(row, text = '', cls = '') {
+      const td = row.insertCell(); td.textContent = text; td.className = cls; return td;
+    }
+    function link(parent, url, text) {
+      if (!url) return;
+      try {
+        const u = new URL(url);
+        if (!['http:', 'https:'].includes(u.protocol)) return;
+        const a = document.createElement('a'); a.href = u.href; a.textContent = text;
+        a.target = '_blank'; a.rel = 'noopener noreferrer'; parent.append(a);
+      } catch (_) { /* 不正なURLはリンクにしない。 */ }
+    }
+    const groups = new Map();
+    for (const c of charts) {
+      if (!groups.has(String(c.level))) groups.set(String(c.level), []);
+      groups.get(String(c.level)).push(c);
+    }
+    for (const level of header.level_order) {
+      const group = groups.get(String(level)); if (!group?.length) continue;
+      const mark = header.symbol + level;
+      const anchor = document.createElement('a'); anchor.href = '#level-' + level; anchor.textContent = mark; nav.append(anchor);
+      const sep = rows.insertRow(); sep.className = 'group'; sep.id = 'level-' + level;
+      const groupCell = cell(sep, `${mark} (${group.length}譜面)`); groupCell.colSpan = 7;
+      group.forEach((c, i) => {
+        const row = rows.insertRow(); row.className = 'chart' + (i % 2 ? ' alt' : '');
+        cell(row, mark);
+        const title = cell(row);
+        if (/^[a-f0-9]{32}$/i.test(c.md5)) link(title, 'https://bms-ir.org/new/song?songmd5=' + encodeURIComponent(c.md5), c.title);
+        else title.textContent = c.title;
+        cell(row, c.artist); link(cell(row, '', 'links'), c.url, '本体');
+        link(cell(row, '', 'links'), c.url_diff, '差分');
+        if (/^[a-f0-9]{32}$/i.test(c.md5)) link(cell(row, '', 'links'), 'https://bms-score-viewer.pages.dev/view?md5=' + encodeURIComponent(c.md5), 'view');
+        else cell(row);
+        cell(row, c.comment || '', 'comment');
+      });
+    }
+    if (!charts.length) { const td = cell(rows.insertRow(), '登録されている譜面はありません。', 'empty'); td.colSpan = 7; }
+  </script>
 </body>
+
 </html>
